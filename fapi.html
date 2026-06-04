@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>Fetching in js</title>
+    </head>
+    <body>
+        <div id="root"></div>
+        <script>
+            const app=document.getElementById('root');
+            fetch("https://dummyjson.com/users")
+            .then(res=>res.json())
+            .then(data=>{
+                data.users.slice(0,6).forEach(user => {
+                    app.innerHTML +=`<table border="2">
+                                    <thead>
+                                        <tr>
+                                        <th>firstName</th>
+                                        <th>lastName</th>
+                                        <th>age</th>
+                                        <th>email</th>
+                                        </tr>
+                                    </thead>
+                                    <thead></thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>
+                                                ${user.firstName}
+                                            </td>
+                                             <td>
+                                                ${user.lastName}
+                                            </td>
+                                            <td>
+                                                ${user.age}
+                                            </td>
+                                            <td>
+                                                ${user.email}
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                    </table>`
+                });
+            })
+        </script>
+    </body>
+</html>

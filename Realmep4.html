@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RealmeP4 Spec</title>
+    <style>
+        body {
+            /* background-color: grey; */
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        img {
+            width: 500px;
+            height: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="display: flex; justify-content: center;">RealmeP4 Specifications</h1>
+     <img id="myimage" src="https://rukminim1.flixcart.com/image/1536/1536/xif0q/mobile/m/c/l/-original-imahjzf6fu6bddkb.jpeg?q=90" alt="image1"/>
+    <script>
+        const images=["https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/b/s/e/-original-imahjzf6e7ndfrgj.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/b/s/e/-original-imahjzf6e7ndfrgj.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/t/h/n/-original-imahjzf6v38cnzvz.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/t/s/i/-original-imahjzf6hf8npwq6.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/0/3/g/-original-imahjzf66fgarbt2.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/j/p/w/-original-imahjzf676uustjz.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/b/n/2/-original-imahjzf6zpezn2tp.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/c/h/p/-original-imahjzf6kzh8cnd9.jpeg?q=90"]
+        let index = 0;
+        document.body.addEventListener("click",function(){
+            index = (index+1) % images.length;
+            document.getElementById("myimage").src = images[index];
+        });
+    </script>
+</body>
+
+</html>

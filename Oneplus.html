@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oneplus 15R Spec</title>
+    <style>
+        body {
+            /* background-color: grey; */
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        img {
+            width: 500px;
+            height: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="display: flex; justify-content: center;">Oneplus 15R Specifications</h1>
+     <img id="myimage" src="https://m.media-amazon.com/images/I/41Hmn9tuI1L._SY300_SX300_QL70_FMwebp_.jpg" alt="image1"/>
+    <script>
+        const images=["https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/h/z/k/-original-imahjyvxrsqasbyz.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/8/p/n/-original-imahjyvxgfvtxusb.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/a/c/c/-original-imahjyvxse6ybyyz.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/2/i/k/15r-5g-cph2767-oneplus-original-imahgutx2ehffadq.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/r/z/i/-original-imahjyvxzrk5rnbx.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/s/y/q/-original-imahjyvxnecgsdga.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/0/c/w/-original-imahjyvxzf9z5fwu.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/t/i/c/15r-5g-cph2767-oneplus-original-imahgutxdhbqnwkz.jpeg?q=90"]
+        let index=0;
+
+
+        function updateimage(){
+            document.getElementById("myimage").src =images[index]
+        }
+
+        function nextimage(){
+            index=(index+1) % images.length;
+            updateimage();
+        }
+        function previmage(){
+            index=(index-1 + images.length) % images.length;
+            updateimage();
+
+        }
+        document.addEventListener("keydown",function(event){
+            if (event.key ==="ArrowRight"){
+                nextimage()
+            }
+            else if (event.key === "ArrowLeft"){
+                previmage()
+            }
+        });
+    </script>
+</body>
+
+</html>

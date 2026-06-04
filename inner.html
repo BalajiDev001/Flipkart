@@ -1,0 +1,14 @@
+<html>
+    <body>
+        <button id="btm">Clickme</button>
+        <p id="msg"></p>
+        <script>
+            function test(){
+                alert("buton clicked")
+                // document.write("button clicked")
+                document.getElementById('msg').innerHTML="button clicked"
+            }
+            document.getElementById('btm').addEventListener("click",test)
+        </script>
+    </body>
+</html>

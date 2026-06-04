@@ -1,0 +1,53 @@
+.nav{
+    color: white;
+    /* background-color: black; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-content: space-around;
+    border: 2px solid greenyellow; 
+    background-color: black;
+    color: hotpink;
+    padding: 10px;
+   
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7X8sseBG9LssIyDQBAmaWZrQPJix90lv3AA&s");
+   background-size: cover;      /*makes image cover full area */
+  background-position: center;  /* centers the image */
+  background-repeat: no-repeat; /* stops repeating */
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  
+}
+
+a:hover{
+    border: 1px solid white;
+    background-color: gold;
+    color: black;
+    border-radius: 20px;
+}
+
+
+/* a {
+  text-decoration: none;
+  color: inherit;
+  /* cursor: pointer;  hand style */
+  /* cursor: grab; */
+/* cursor: grabbing; */
+/* }  */
+
+
+.image{
+    height:300px;
+    width:300px;
+    display:flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    padding-left: 550px;
+}
+h1{
+    color: rgb(236, 16, 86);
+    padding-left:550px;
+}

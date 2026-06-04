@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MotoEdge 60 Fushion Spec</title>
+    <style>
+        body {
+            /* background-color: grey; */
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        img {
+            width: 500px;
+            height: auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 style="display: flex; justify-content: center;">MotoEdge 60 Fushion Specifications</h1>
+     <img id="myimage" src="https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/8/5/j/-original-imahcygbaf9qkmks.jpeg?q=90" alt="image1"/>
+    <script>
+        const images=["https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/8/5/j/-original-imahcygbaf9qkmks.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/s/3/y/-original-imahcygbzeduvhcc.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/l/h/o/-original-imahcygbymqcghqk.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/t/t/x/-original-imahcygbcnpbsgyg.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/l/q/v/-original-imahcygb2pvp2umk.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/p/h/3/-original-imahcygbynbjhebh.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/0/y/m/-original-imahcygbhftyhptj.jpeg?q=90","https://rukminim2.flixcart.com/image/1536/1536/xif0q/mobile/s/9/o/-original-imahcygbpw9a4zsa.jpeg?q=90"]
+        let index = 0;
+        // document.body.addEventListener("click",changeimage)
+        // document.body.addEventListener("mousedown",changeimage)
+        document.body.addEventListener("dblclick",changeimage)
+        // document.body.addEventListener("touchstart",changeimage)
+        // document.body.addEventListener("ArrowLeft",changeimage)
+        // document.body.addEventListener("ArrowRight",changeimage)
+
+        function changeimage(){
+             index = (index+1) % images.length;
+            document.getElementById("myimage").src = images[index];
+        }
+    </script>
+</body>
+
+</html>
